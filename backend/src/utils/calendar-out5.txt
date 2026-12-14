@@ -1,0 +1,291 @@
+=== Full panchang ===
+{
+  "date": "2026-03-19",
+  "weekday": {
+    "index": 4,
+    "name": {
+      "en": "Thursday",
+      "hi": "गुरुवार",
+      "short": {
+        "en": "Thu",
+        "hi": "गुरु"
+      }
+    }
+  },
+  "hinduDate": {
+    "tithi": {
+      "en": "Amavasya",
+      "hi": "अमावस्या"
+    },
+    "paksha": {
+      "en": "Krishna Paksha",
+      "hi": "कृष्ण पक्ष"
+    },
+    "month": {
+      "amanta": {
+        "en": "Phalguna",
+        "hi": "फाल्गुन"
+      },
+      "purnimanta": {
+        "en": "Chaitra",
+        "hi": "चैत्र"
+      },
+      "isAdhika": false
+    },
+    "ritu": {
+      "en": "Shishir",
+      "hi": "शिशिर"
+    },
+    "samvat": {
+      "vikram": 2083,
+      "label": {
+        "en": "Vikram Samvat 2083",
+        "hi": "विक्रम संवत 2083"
+      }
+    }
+  },
+  "tithi": {
+    "name": {
+      "en": "Amavasya",
+      "hi": "अमावस्या"
+    },
+    "paksha": "krishna",
+    "endsAt": "6:53 AM"
+  },
+  "nakshatra": {
+    "name": {
+      "en": "Uttara Bhadrapada",
+      "hi": "उत्तर भाद्रपद"
+    },
+    "endsAt": "4:04 AM"
+  },
+  "yoga": {
+    "en": "Shukla",
+    "hi": "शुक्ल"
+  },
+  "karana": {
+    "en": "Naga",
+    "hi": "नाग"
+  },
+  "sun": {
+    "sunrise": {
+      "iso": "2026-03-19T00:33:29.018Z",
+      "display": "6:03 AM",
+      "key": "06:03"
+    },
+    "sunset": {
+      "iso": "2026-03-19T12:38:41.705Z",
+      "display": "6:08 PM",
+      "key": "18:08"
+    },
+    "nextSunrise": {
+      "iso": "2026-03-20T00:32:26.692Z",
+      "display": "6:02 AM",
+      "key": "06:02"
+    },
+    "dayLengthMinutes": 725,
+    "dayLength": "12h 5m"
+  },
+  "moon": {
+    "moonrise": {
+      "iso": "2026-03-19T00:30:43.935Z",
+      "display": "6:00 AM",
+      "key": "06:00"
+    },
+    "moonset": {
+      "iso": "2026-03-19T13:02:43.995Z",
+      "display": "6:32 PM",
+      "key": "18:32"
+    }
+  },
+  "rahu": {
+    "start": {
+      "iso": "2026-03-19T08:06:44.447Z",
+      "display": "1:36 PM",
+      "key": "13:36"
+    },
+    "end": {
+      "iso": "2026-03-19T09:37:23.533Z",
+      "display": "3:07 PM",
+      "key": "15:07"
+    },
+    "durationMinutes": 91,
+    "duration": "1h 31m",
+    "type": "inauspicious"
+  },
+  "abhijit": {
+    "start": {
+      "iso": "2026-03-19T06:11:49.018Z",
+      "display": "11:41 AM",
+      "key": "11:41"
+    },
+    "end": {
+      "iso": "2026-03-19T07:00:09.018Z",
+      "display": "12:30 PM",
+      "key": "12:30"
+    },
+    "durationMinutes": 48,
+    "duration": "48m",
+    "type": "auspicious"
+  },
+  "brahma": {
+    "start": {
+      "iso": "2026-03-18T22:57:29.018Z",
+      "display": "4:27 AM",
+      "key": "04:27"
+    },
+    "end": {
+      "iso": "2026-03-18T23:45:29.018Z",
+      "display": "5:15 AM",
+      "key": "05:15"
+    },
+    "durationMinutes": 48,
+    "duration": "48m",
+    "type": "auspicious"
+  },
+  "choghadiyaDay": [
+    "Shubh 6:03 AM-7:34 AM",
+    "Rog 7:34 AM-9:04 AM",
+    "Udveg 9:04 AM-10:35 AM",
+    "Char 10:35 AM-12:06 PM",
+    "Labh 12:06 PM-1:36 PM",
+    "Amrit 1:36 PM-3:07 PM",
+    "Kaal 3:07 PM-4:38 PM",
+    "Shubh 4:38 PM-6:08 PM"
+  ],
+  "lagna": {
+    "atSunrise": {
+      "rashi": {
+        "en": "Meen",
+        "hi": "मीन",
+        "western": "Pisces",
+        "symbol": "♓"
+      },
+      "index": 11,
+      "degreeInSign": 2.93
+    },
+    "shubhLagna": {
+      "rashi": {
+        "en": "Meen",
+        "hi": "मीन",
+        "western": "Pisces",
+        "symbol": "♓"
+      },
+      "index": 11,
+      "start": {
+        "iso": "2026-03-19T00:33:29.018Z",
+        "display": "6:03 AM",
+        "key": "06:03"
+      },
+      "end": {
+        "iso": "2026-03-19T01:53:19.987Z",
+        "display": "7:23 AM",
+        "key": "07:23"
+      },
+      "note": {
+        "en": "The rising sign (lagna) at sunrise. Lagna suitability depends on the activity, so a family pandit may choose a different window.",
+        "hi": "सूर्योदय के समय उदीयमान लग्न। किसी कार्य के लिए शुभ लग्न कार्य के अनुसार तय होता है, इसलिए पारिवारिक पंडित भिन्न समय चुन सकते हैं।"
+      }
+    },
+    "nextChangeAt": {
+      "iso": "2026-03-19T01:53:19.987Z",
+      "display": "7:23 AM",
+      "key": "07:23"
+    }
+  },
+  "observances": [
+    "festival:chaitra-navratri",
+    "vrat:amavasya"
+  ]
+}
+
+=== 2026 festival dates (Varanasi) ===
+2026-01-03  pausha-purnima           Pausha Purnima
+2026-01-13  lohri                    Lohri
+2026-01-14  makar-sankranti          Makar Sankranti
+2026-02-01  magha-purnima            Magha Purnima
+2026-02-15  maha-shivratri           Maha Shivratri
+2026-03-03  holika-dahan             Holika Dahan
+2026-03-04  holi                     Holi
+2026-03-19  chaitra-navratri         Chaitra Navratri Begins
+2026-04-02  hanuman-jayanti          Hanuman Jayanti
+2026-04-14  baisakhi                 Baisakhi / Mesha Sankranti
+2026-04-18  chaitra-navratri         Chaitra Navratri Begins
+2026-04-18  gudi-padwa               Gudi Padwa / Ugadi
+2026-04-25  ram-navami               Ram Navami
+2026-05-01  buddha-purnima           Buddha Purnima
+2026-05-16  vat-savitri-vrat         Vat Savitri Vrat
+2026-05-19  akshaya-tritiya          Akshaya Tritiya
+2026-05-31  buddha-purnima           Buddha Purnima
+2026-08-28  guru-purnima             Guru Purnima
+2026-09-04  janmashtami              Krishna Janmashtami
+2026-09-15  nag-panchami             Nag Panchami
+2026-09-17  vishwakarma-puja         Vishwakarma Puja
+2026-09-26  raksha-bandhan           Raksha Bandhan
+2026-10-13  hartalika-teej           Hartalika Teej
+2026-10-14  ganesh-chaturthi         Ganesh Chaturthi
+2026-10-25  anant-chaturdashi        Anant Chaturdashi
+2026-11-08  diwali                   Diwali / Lakshmi Puja
+2026-11-10  sharad-navratri          Sharad Navratri Begins
+2026-11-17  durga-ashtami            Durga Ashtami
+2026-11-18  maha-navami              Maha Navami
+2026-11-19  dussehra                 Dussehra / Vijayadashami
+2026-11-27  karva-chauth             Karva Chauth
+2026-12-09  govardhan-puja           Govardhan Puja
+2026-12-10  bhai-dooj                Bhai Dooj
+2026-12-15  chhath-puja              Chhath Puja
+2026-12-20  devutthana-ekadashi      Devutthana Ekadashi
+2026-12-24  kartik-purnima           Kartik Purnima
+
+=== Ekadashi / Purnima / Amavasya 2026 ===
+2026-01-03  purnima-vrat   Purnima Vrat
+2026-01-14  ekadashi       Saphala Ekadashi
+2026-01-18  amavasya       Amavasya
+2026-01-29  ekadashi       Putrada Ekadashi
+2026-02-01  purnima-vrat   Purnima Vrat
+2026-02-13  ekadashi       Shattila Ekadashi
+2026-02-17  amavasya       Amavasya
+2026-02-27  ekadashi       Jaya Ekadashi
+2026-03-03  purnima-vrat   Purnima Vrat
+2026-03-15  ekadashi       Vijaya Ekadashi
+2026-03-19  amavasya       Amavasya
+2026-03-29  ekadashi       Amalaki Ekadashi
+2026-04-02  purnima-vrat   Purnima Vrat
+2026-04-13  ekadashi       Papmochani Ekadashi
+2026-04-17  amavasya       Amavasya
+2026-04-27  ekadashi       Kamada Ekadashi
+2026-05-01  purnima-vrat   Purnima Vrat
+2026-05-13  ekadashi       Varuthini Ekadashi
+2026-05-16  amavasya       Amavasya
+2026-05-27  ekadashi       Mohini Ekadashi
+2026-05-31  purnima-vrat   Purnima Vrat
+2026-06-11  ekadashi       Apara Ekadashi
+2026-06-15  amavasya       Amavasya
+2026-06-25  ekadashi       Nirjala Ekadashi
+2026-06-29  purnima-vrat   Purnima Vrat
+2026-07-11  ekadashi       Adhika Apara Ekadashi
+2026-07-14  amavasya       Amavasya
+2026-07-25  ekadashi       Adhika Nirjala Ekadashi
+2026-07-29  purnima-vrat   Purnima Vrat
+2026-08-09  ekadashi       Yogini Ekadashi
+2026-08-12  amavasya       Amavasya
+2026-08-23  ekadashi       Devshayani Ekadashi
+2026-08-28  purnima-vrat   Purnima Vrat
+2026-09-07  ekadashi       Kamika Ekadashi
+2026-09-11  amavasya       Amavasya
+2026-09-22  ekadashi       Shravana Putrada Ekadashi
+2026-09-26  purnima-vrat   Purnima Vrat
+2026-10-06  ekadashi       Aja Ekadashi
+2026-10-10  amavasya       Amavasya
+2026-10-22  ekadashi       Parivartini Ekadashi
+2026-10-26  purnima-vrat   Purnima Vrat
+2026-11-05  ekadashi       Indira Ekadashi
+2026-11-09  amavasya       Amavasya
+2026-11-21  ekadashi       Papankusha Ekadashi
+2026-11-24  purnima-vrat   Purnima Vrat
+2026-12-04  ekadashi       Rama Ekadashi
+2026-12-08  amavasya       Amavasya
+2026-12-20  ekadashi       Devutthana Ekadashi
+2026-12-24  purnima-vrat   Purnima Vrat
+
+Elapsed: 4048 ms

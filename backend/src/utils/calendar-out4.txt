@@ -1,0 +1,14 @@
+=== Full panchang ===
+file:///c:/Users/kumar/Puja-Project/backend/services/panchang/panchang.js:242
+        (!monthMayChange && options.monthHint) ||
+          ^
+
+ReferenceError: monthMayChange is not defined
+    at computePanchang (file:///c:/Users/kumar/Puja-Project/backend/services/panchang/panchang.js:242:11)
+    at getPanchang (file:///c:/Users/kumar/Puja-Project/backend/services/panchang/panchang.js:485:19)
+    at file:///c:/Users/kumar/Puja-Project/backend/utils/probeCalendar.mjs:8:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.21.0
